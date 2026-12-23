@@ -178,9 +178,7 @@ The screen, the microphone and the speaker are extras. Tilt and Soredia lived in
 ### The observatory
 The engine comes with a small web app I call the observatory. From the browser you start creatures and pick their lifespans, then watch each one's now and story, read its mind, and check what it said against what it actually did. You can talk to it, read the shared board, set its limits and profiles for each part of the day, and look back at its birth and its lives.
 
-![The observatory: all creatures side by side](images/observatory-all.jpg "all creatures (demo data)")
-
-![The observatory: the shared board](images/observatory-board.jpg "the shared board (demo data)")
+<!-- screenshots: observatory -->
 
 The best place to check what Wren actually did is still its own [notebook](https://spaceexplorer01.github.io/).
 
