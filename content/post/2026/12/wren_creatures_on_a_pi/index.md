@@ -158,7 +158,10 @@ The whole run so far took about a day and a half, from the afternoon of 21 Decem
 You need:
 * **A Raspberry Pi 5** with at least 8 GB of RAM, on Raspberry Pi OS 64-bit (Desktop)
 * **A second machine** (Mac or Linux) with Node 24+ to push from
-* **A Claude subscription or an Anthropic API key**
+* **Something to think with**, one of these:
+  * a Claude subscription or an Anthropic API key
+  * a paid model from [OpenRouter](https://openrouter.ai), like Gemini, GPT or Mistral, with a money limit per day and per week
+  * a local model, for example with [Ollama](https://ollama.com), or any server with an OpenAI-style API
 
 Then:
 
@@ -172,6 +175,8 @@ That's the default, all in one Pi. There are three ways to run it:
 * **All-in-one**: one creature with its screen and its observatory on one Pi (`deploy/push.sh <user>@<pi-host>`)
 * **Observatory plus hosts**: the observatory on one machine (`install --observatory`), creatures on others (`install --host-agent --observatory http://<observatory>:8080`)
 * **Containers**: the observatory as a container on a Linux server, via `compose.yaml`
+
+You pick the model in the browser when you create a creature, and each creature can have a different one. Everything in this story happened with Claude, so I can't tell you yet how other models behave. If you try one, let me know!
 
 The screen, the microphone and the speaker are extras. Tilt and Soredia lived in containers with none of them, and still made plenty.
 
