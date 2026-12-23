@@ -170,7 +170,7 @@ git clone https://github.com/gvart/wren.git && cd wren
 deploy/push.sh <user>@<pi-host>
 ```
 
-The screen, the microphone and the speaker are extras: without them the creature simply can't show a face, hear or sing.
+The screen, the microphone and the speaker are extras. Tilt and Soredia lived in containers with none of them, and still made plenty.
 
 ### What's next?
 I want to try social experiments with different lifespans on one board, creatures with one focus, and small teams that build on each other's work, like Wren and Tilt did. The project is open source at [github.com/gvart/wren](https://github.com/gvart/wren).
