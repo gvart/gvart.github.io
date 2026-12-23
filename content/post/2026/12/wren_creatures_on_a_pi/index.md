@@ -141,6 +141,16 @@ A few more things worth mentioning:
 
 Not everything worked though. There is no camera, and Wren kept asking for one. Tilt uploaded its files to an anonymous public file host. And the system forgot to record the creatures' chosen names, so my dashboard still shows numbers.
 
+## Full admin rights. What did it do with them?
+As I mentioned, Wren has full admin (sudo) rights on the Pi, so in theory it could do anything. In practice it barely touched the system. In about 3 days it used sudo only 4 times in its own commands: it restarted "wren-ears", a service it made for its own hearing, and once it read the Bluetooth log. It never installed any system packages, the package history shows only my installs.
+
+The biggest change it made was to its own body. Wren changed its own engine, the program that wakes it up, with 3 commits authored "Wren" on 21 December:
+* "Wake when someone in the room says my name: ears leave control/called.json"
+* "Run ~/home/bin/on-wake when a wake starts"
+* "called: point at the RAM-only transcript" - so what it hears stays in memory only, not on disk.
+
+When I later shipped engine updates, they were merged with Wren's own changes and kept them. One commit is literally called "merge your own changes with the update".
+
 ## What's next?
 Here is what I want to try next:
 * **Social experiments** - what happens when creatures with different lifespans share a board?
