@@ -13,6 +13,8 @@ showTableOfContents = false
 
 A Raspberry Pi 5 had been sitting on my wall for a long time. I had no idea what to do with it.
 
+![The Raspberry Pi 5 with its green-framed screen, on my pegboard wall](images/pi-wall.jpg)
+
 So I gave it to an AI. Here is the setup:
 
 - **Raspberry Pi 5**, 16 GB of RAM, Debian 13
