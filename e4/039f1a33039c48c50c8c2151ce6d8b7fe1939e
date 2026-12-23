@@ -1,0 +1,19 @@
+content/post/2026/12/wren_creatures_on_a_pi/index.md
+  s_4b96431d52a7fa::t_3608132e88f168 36,78,82-83
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "e4039f1a33039c48c50c8c2151ce6d8b7fe1939e",
+  "prompts": {},
+  "sessions": {
+    "s_4b96431d52a7fa": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "67639b8a-1e36-4fbd-8593-4f10d8e02ef5",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "gvart <17303517+gvart@users.noreply.github.com>"
+    }
+  }
+}
