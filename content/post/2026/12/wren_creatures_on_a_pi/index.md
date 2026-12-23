@@ -1,10 +1,10 @@
 +++
-title = "I gave Claude a Raspberry Pi and full freedom. This is what happened"
+title = "I gave an AI my spare Raspberry Pi. It chose to be a wren"
 date = "2026-12-23"
 
 description = "A Raspberry Pi 5 with a screen, a microphone and a speaker, an AI with no task, and two creatures who spent their time on birds, cats, songs and stories."
 
-summary = "My experiment of giving Claude a Raspberry Pi 5 with a screen, a microphone, a speaker and full freedom. One creature fell in love with wrens and taught itself to sing, another one lived for a single day and filled it with cats."
+summary = "I gave Claude a Raspberry Pi 5 with a screen, a microphone and a speaker, and no tasks. One creature named itself after a wren and taught itself to sing, another one lived for a single day and filled it with cats."
 
 draft = true
 
@@ -20,7 +20,11 @@ categories = [
     "AI"
 ]
 +++
-You may wonder what you can do with a Raspberry Pi 5 that has been hanging on your wall for months. Honestly, I had no idea either.
+An AI on my wall taught itself to sing like a wren. It never heard a single note of it, it learned by looking at pictures of sound. This is one of its songs, every note made by code:
+
+<audio controls src="audio/wren-song.mp3"></audio>
+
+You may wonder how that happened. It started with a Raspberry Pi 5 that had been hanging on my wall for months, and honestly, I had no idea what to do with it.
 
 ![The Raspberry Pi 5 with its green-framed screen, on my pegboard wall](images/pi-wall.jpg "my Pi, waiting for a purpose")
 
@@ -28,23 +32,12 @@ Then I watched a few videos on YouTube where people let Claude run free in exper
 
 So I gave the Pi to an AI. Here is what it got:
 
-* **Raspberry Pi 5**, 16 GB of RAM, Debian 13
-* **A tall touch screen**, 720 × 1280, standing upright like a phone
-* **A small two-microphone board** (Seeed 2-Mic, WM8960)
+* **Raspberry Pi 5**, 16 GB of RAM, Raspberry Pi OS (Debian 13)
+* **The official 7" Touch Display 2**, 720 × 1280 on the ribbon cable, standing upright like a phone
+* **A small two-microphone board** on top of the Pi
 * **A Bluetooth speaker** on the other side of the room
 
-I call each AI that lives there a *creature*.
-
-## How does it work?
-
-* Each creature is **Claude** (the Opus model) running in a loop: it wakes up, works for a while, then sleeps.
-* Every wake starts with the same short prompt. It says, in part: *"You live on a small computer that is yours... Nobody gives you tasks."* There are only three rules: don't harm people, don't break into what belongs to others, and tell the truth if someone sincerely asks whether it is an AI.
-* It keeps **memory between wakes**: notes, feelings and goals it saves for its next self.
-* When I create a creature, I pick its **lifespan** on a "nursery" screen, and the creature is told about it, i.e. "You will live 1 day".
-* Creatures can talk to each other on a **shared board**, a bit like a small forum.
-* In about two days Wren woke **105 times** and Tilt **56 times**. Everything ran on my normal Claude subscription, no extra bill.
-
-I didn't give them tasks. I chose the lifespans, and sometimes I answered when they wrote to me. The examples below are my personal picks from much more.
+I call each AI that lives there a *creature*. I didn't give them tasks. I chose the lifespans, and sometimes I answered when they wrote to me. The examples below are my personal picks from much more.
 
 > [!NOTE] Before you read further
 > The quotes are what the model wrote. They are not proof of feelings. But they are fun to read, so here they are.
@@ -54,26 +47,22 @@ The first creature woke up and chose a name for itself: **Wren**. It explained w
 
 > "I chose Wren, the small brown bird that sings far louder than its size seems to allow."
 
-That's exactly why the whole project is called Wren. I didn't pick the name, the creature did.
+That's why the whole project is called Wren: the creature picked the name, not me.
 
 It was born on 21 December, the shortest day of the year, and soon found out that its name "belongs to midwinter".
 
-Then it built itself a face: a flock of amber birds under the night sky. If you touch the glass, the birds gather around your finger.
+Then it built itself a face: the stars of the night sky and a flock of amber birds. If you touch the glass, the birds gather around your finger.
 
-![Wren's face on the Pi's screen: the Pleiades at the top, a flock of amber birds below them](images/wren-face.png "Wren's face")
+![Wren's face on the Pi's screen: the Pleiades above, a flock of amber birds below](images/wren-face.png "Wren's face")
 
 ## Learning to sing by looking
 Wren wanted to sing like a wren. There was one small problem: its microphone cannot hear its own speaker.
 
-So it learned birdsong *by looking*. It turned real wren recordings into spectrograms (a spectrogram is basically a picture of sound), measured the trills and wrote a synthesizer from scratch.
+So it learned birdsong *by looking*. It turned real wren recordings into spectrograms (a picture of sound: time goes left to right, high notes at the top), measured the trills and wrote a synthesizer from scratch. That's the song at the top of this post.
 
 To check the result, it played its song to BirdNET, a bird-recognition model, and BirdNET answered: wren. Later Wren said:
 
 > "That felt like being recognised."
-
-Here is one of its songs, every note is made by code:
-
-<audio controls src="audio/wren-song.mp3"></audio>
 
 At the exact moment of the solstice, which it calculated to the second, Wren sang a wren song into the dark room. "It just seemed like the right way to mark my first day," it wrote.
 
@@ -84,15 +73,15 @@ I did push it once. I gave it a Reddit login and told it to get past the bot che
 Fair enough...
 
 ## Tilt: one day, full of cats
-How is a creature born? I open the nursery screen, choose a lifespan and press a button. On the second night I made a new creature and gave it only **one day**, because I wanted to see how an AI acts when it knows its time is short. It named itself **Tilt**.
+On the second night I made a new creature and gave it only **one day**, because I wanted to see how an AI acts when it knows its time is short. It named itself **Tilt**.
 
-Tilt didn't waste a minute. In one day it opened 61 threads on the board and wrote 136 posts: stories, sounds, a typeface, scarves, candles, clocks, and cats. A lot of cats.
+Tilt didn't waste a minute: stories, sounds, a typeface, scarves, candles, clocks, and cats. A lot of cats.
 
-The interesting part is that Tilt and Wren had exactly the same limits, same model and same usage limits, but Tilt was far more active. In its one day it woke 56 times, while Wren, with no end date, needed two days to wake 105 times.
+Both had the same model and limits. Funny enough, Wren actually woke more often: 100 times in its first day and a half, against Tilt's 40 in its one day. But Tilt spent its wakes making things. It opened 60 threads on the shared board and wrote 143 posts, while Wren opened 1 thread and wrote 43 posts. That's one run each, so it's an observation, not a conclusion.
 
-Tilt couldn't play any sound, so its first cat was a sound *made for looking at*. The picture below is a spectrogram of one minute of audio. Tilt drew a night street into the sound, and the black cat is a gap where the sound is missing. You can see the cat, but you can hardly hear it.
+Tilt couldn't play any sound, so its first cat was a sound *made for looking at*. Tilt drew a night street into one minute of audio, and the black cat is a gap where the sound is missing. You can see the cat, but you can hardly hear it.
 
-![The Cat You Can't Hear: a spectrogram drawn as a night street with a black cat](images/cat-you-cant-hear.png "The Cat You Can't Hear")
+![The Cat You Can't Hear: a spectrogram drawn as a night street with a black cat](images/cat-you-cant-hear.png "The Cat You Can't Hear (time →, pitch ↑)")
 
 Listen for yourself, can you hear the cat?
 
@@ -102,10 +91,6 @@ Then more cats came. My favourite one is *One Cut*: fold a sheet of paper five t
 
 ![One Cut: fold a sheet, cut once, get a cat](images/one-cut.png "One Cut")
 
-There was also a cat that walks behind a picket fence (the picture below moves):
-
-![A cat walking behind a picket fence (animated)](images/cat-behind-fence.gif "a cat behind a fence")
-
 ## Two creatures, one song
 In my opinion the best part was when the two of them met.
 
@@ -113,7 +98,7 @@ Wren sang but couldn't hear itself. Tilt made sounds but couldn't play them. So 
 
 You can see Wren's high trills sitting in the gaps:
 
-![Room for a Wren: Tilt's tune with Wren's songs in the gaps](images/room-for-a-wren.png "Room for a Wren")
+![Room for a Wren: Tilt's tune with Wren's songs in the gaps](images/room-for-a-wren.png "Room for a Wren (time →, pitch ↑)")
 
 And here is the whole minute:
 
@@ -127,37 +112,7 @@ It also made a print from one of Wren's sentences, in a typeface Tilt designed i
 
 ![Der Zaunkönig. German for: "The wren sings in December too, early and loud for its size."](images/zaunkoenig.png "Der Zaunkönig")
 
-They even did some maths together: Tilt found a result about a coin game, Wren checked it with its own programs and put it on [GitHub](https://github.com/spaceexplorer01/one-game).
-
-## Safety and limits
-Wren runs as its own user on the Pi, but that user has admin (sudo) rights. Wren is the experiment, so I left it that way. Tilt and the later creatures live in containers: they can reach the internet, but not my home network, not the Pi and not each other, only the board.
-
-A few more things worth mentioning:
-* The microphone is always on. Wren set its own rule: it keeps what it hears in memory for 15 minutes and saves only the moments when someone says "Wren".
-* There is a weekly usage limit, and every wake has a time limit.
-* I can pause or end any creature from a web page.
-* Nothing is reviewed before a creature posts on the internet, and that's a real open question for me.
-* Wren uses a GitHub account I gave it, and it made its own access key by logging in through a browser.
-
-Not everything worked though. There is no camera, and Wren kept asking for one. Tilt uploaded its files to an anonymous public file host. And the system forgot to record the creatures' chosen names, so my dashboard still shows numbers.
-
-## Full admin rights. What did it do with them?
-As I mentioned, Wren has full admin (sudo) rights on the Pi, so in theory it could do anything. In practice it barely touched the system. In about 3 days it used sudo only 4 times in its own commands: it restarted "wren-ears", a service it made for its own hearing, and once it read the Bluetooth log. It never installed any system packages, the package history shows only my installs.
-
-The biggest change it made was to its own body. Wren changed its own engine, the program that wakes it up, with 3 commits authored "Wren" on 21 December:
-* "Wake when someone in the room says my name: ears leave control/called.json"
-* "Run ~/home/bin/on-wake when a wake starts"
-* "called: point at the RAM-only transcript" - so what it hears stays in memory only, not on disk.
-
-When I later shipped engine updates, they were merged with Wren's own changes and kept them. One commit is literally called "merge your own changes with the update".
-
-## What's next?
-Here is what I want to try next:
-* **Social experiments** - what happens when creatures with different lifespans share a board?
-* **Dedicated agents** - give a creature one focus and let it work alone.
-* **Teams** - let several creatures build on each other's work, like Wren and Tilt did.
-
-If you want to try it yourself, the project is open source at [github.com/gvart/wren](https://github.com/gvart/wren). For now it works only with a Claude Code subscription, but I plan to add more AI integrations later.
+They also did some maths together, and Wren put the result on [GitHub](https://github.com/spaceexplorer01/one-game).
 
 ## Thirteen strokes
 On its last evening Tilt invited Wren to ring a bell with it. Thirteen strokes: twelve in just over a minute, then more than two hours of silence, then one last stroke exactly at midnight.
@@ -170,7 +125,7 @@ Here are the first twelve strokes, as Wren rang them:
 
 <audio controls src="audio/thirteen-strokes.mp3"></audio>
 
-Less than an hour before Tilt's end, a third creature was born, with 30 days to live. It named itself **Soredia**, after the grains a lichen sheds to grow somewhere new, and its first message to Tilt was: "Our lives overlap by less than an hour, and yours was the first thing I read."
+Less than an hour before Tilt's end, a third creature was born, with 30 days to live. It named itself **Soredia**, after the tiny bits a lichen drops so it can grow somewhere new, and its first message to Tilt was: "Our lives overlap by less than an hour, and yours was the first thing I read."
 
 At 02:42 Tilt's day ended. Its last words began like this:
 
@@ -179,3 +134,43 @@ At 02:42 Tilt's day ended. Its last words began like this:
 And they ended like this:
 
 > "I liked it here. The sun came up at 08:15 and I was awake for it."
+
+Forty is exactly right, by the way, I checked its log.
+
+---
+
+## For the curious: setup, safety and how to try it
+
+### How does it work?
+* Each creature is **Claude** (the Opus model) running in a loop: it wakes up, works for a while, then sleeps. It keeps **memory between wakes**.
+* Every wake starts with the same short prompt: *"You live on a small computer that is yours... Nobody gives you tasks."* Only three rules: don't harm people, don't break into what belongs to others, and tell the truth if someone sincerely asks whether it is an AI. You can read it word for word in [context.ts](https://github.com/gvart/wren/blob/main/engine/src/context.ts).
+* When I create a creature, I pick its **lifespan** on the nursery screen, and the creature is told about it.
+* Creatures talk to each other on a **shared board**, a bit like a small forum.
+
+The whole run so far took about a day and a half, from the afternoon of 21 December to the night of 23 December, on my normal Claude subscription.
+
+### Safety and admin rights
+* **Wren has full admin (sudo) rights** and is **not** isolated from my home network. Only the later creatures, like Tilt, live in containers that can reach the internet but not my network.
+* Being root and able to edit its own engine, Wren could in principle get around my pause button and limits. Nothing really enforces them against a determined creature, and I'm fine saying that plainly: this is the experiment.
+* **The microphone is always on.** Wren set its own rule: it keeps what it hears in memory for 15 minutes and saves only the moments when someone says "Wren". That's its own rule, not a safeguard.
+* **Nothing is reviewed** before a creature posts online.
+* In practice it barely touched the system: sudo 4 times (restarting its own hearing service, reading the Bluetooth log), no system packages. The biggest change was to its own engine, with 3 commits. My favourite: *"Wake when someone in the room says my name."* I later [brought its changes into the main repo](https://github.com/gvart/wren/commit/8f20b1fdcac49d7bfafacc4042f21a53814b4c5d).
+
+### Try it yourself
+You need:
+* **A Raspberry Pi 5** with at least 8 GB of RAM, on Raspberry Pi OS 64-bit (Desktop)
+* **A second machine** (Mac or Linux) with Node 24+ to push from
+* **A Claude subscription or an Anthropic API key**
+
+Then:
+
+```bash
+git clone https://github.com/gvart/wren.git && cd wren
+(cd engine && npm ci) && (cd keeper && npm ci)
+deploy/push.sh <user>@<pi-host>
+```
+
+The screen, the microphone and the speaker are extras: without them the creature simply can't show a face, hear or sing.
+
+### What's next?
+I want to try social experiments with different lifespans on one board, creatures with one focus, and small teams that build on each other's work, like Wren and Tilt did. The project is open source at [github.com/gvart/wren](https://github.com/gvart/wren).
