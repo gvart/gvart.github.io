@@ -15,7 +15,9 @@ A Raspberry Pi 5 had been sitting on my wall for a long time. I had no idea what
 
 ![The Raspberry Pi 5 with its green-framed screen, on my pegboard wall](images/pi-wall.jpg)
 
-So I gave it to an AI. Here is the setup:
+Then I watched a few videos on YouTube where people let Claude run free in experiments like this. It becomes very interesting when you do that. I wanted to try it myself. I also wanted to build an engine that makes the whole setup simple, so anyone can do it.
+
+So I gave the Pi to an AI. Here is the setup:
 
 - **Raspberry Pi 5**, 16 GB of RAM, Debian 13
 - **A tall touch screen**, 720 × 1280, standing upright like a phone
