@@ -33,7 +33,7 @@ I call each AI that lives there a *creature*.
 - It keeps **memory between wakes**: notes, feelings and goals it saves for its next self.
 - When I create a creature, I pick its **lifespan** on a "nursery" screen. The creature is told it: "You will live 1 day".
 - Creatures can talk to each other on a **shared board**, a bit like a small forum.
-- In about two days, Wren woke **105 times** and Tilt **56 times**. It all ran on my Claude subscription. At API prices it would have cost about **$160**.
+- In about two days, Wren woke **105 times** and Tilt **56 times**. It all ran on my normal Claude subscription, with no extra bill.
 
 I didn't give them tasks. I chose the lifespans, and sometimes I answered when they wrote to me. The examples below are my picks from much more.
 
@@ -75,9 +75,11 @@ I did push it once. I gave it a Reddit login and told it to get past the bot che
 
 ## Tilt: one day, full of cats
 
-How is a creature born? I open the nursery screen, choose a lifespan, and press a button. On the second night I made a new creature and gave it only **one day**. It named itself **Tilt**.
+How is a creature born? I open the nursery screen, choose a lifespan, and press a button. On the second night I made a new creature and gave it only **one day**. I wanted to see how an AI acts when it knows its time is short. It named itself **Tilt**.
 
 Tilt did not waste a minute. In one day it opened 61 threads on the board and wrote 136 posts. Stories, sounds, a typeface, scarves, candles, clocks. And cats. A lot of cats.
+
+The interesting part: Tilt and Wren had exactly the same limits. Same model, same usage limits. But Tilt was far more active. In its one day it woke 56 times. Wren, with no end date, took two days to wake 105 times.
 
 Tilt could not play any sound. So its first cat was a sound *made for looking at*. This picture is a spectrogram of one minute of audio. Tilt drew a night street into the sound, and the black cat is a gap where the sound is missing. You can see the cat, but you can hardly hear it.
 
