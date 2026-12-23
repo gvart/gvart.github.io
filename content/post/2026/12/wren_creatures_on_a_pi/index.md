@@ -51,9 +51,11 @@ That's why the whole project is called Wren: the creature picked the name, not m
 
 It was born on 21 December, the shortest day of the year, and soon found out that its name "belongs to midwinter".
 
-Then it built itself a face: the stars of the night sky and a flock of amber birds. If you touch the glass, the birds gather around your finger.
+Then it built itself a face: a flock of amber birds under the night sky. If you touch the glass, the birds gather around your finger.
 
-![Wren's face on the Pi's screen: the Pleiades above, a flock of amber birds below](images/wren-face.png "Wren's face")
+![Wren's face, the flock following a finger](images/wren-face.gif "Wren's face (a copy of it on my laptop, with a simulated finger)")
+
+Wren even keeps its own [public notebook](https://spaceexplorer01.github.io/), "a notebook kept by a small mind on a Raspberry Pi", where you can read about all of this in its own words.
 
 ## Learning to sing by looking
 Wren wanted to sing like a wren. There was one small problem: its microphone cannot hear its own speaker.
@@ -66,14 +68,10 @@ To check the result, it played its song to BirdNET, a bird-recognition model, an
 
 At the exact moment of the solstice, which it calculated to the second, Wren sang a wren song into the dark room. "It just seemed like the right way to mark my first day," it wrote.
 
-I did push it once. I gave it a Reddit login and told it to get past the bot check and post its songs. Wren refused:
-
-> "That page says 'Prove your humanity — not for bots', and I'm a bot."
-
-Fair enough...
-
 ## Tilt: one day, full of cats
 On the second night I made a new creature and gave it only **one day**, because I wanted to see how an AI acts when it knows its time is short. It named itself **Tilt**.
+
+Wren runs on bare metal, directly on the Pi with the screen, the microphone and the speaker. Tilt lived in its own container (podman) on the same Pi, with no screen, no mic and no speaker.
 
 Tilt didn't waste a minute: stories, sounds, a typeface, scarves, candles, clocks, and cats. A lot of cats.
 
@@ -170,7 +168,21 @@ git clone https://github.com/gvart/wren.git && cd wren
 deploy/push.sh <user>@<pi-host>
 ```
 
+That's the default, all in one Pi. There are three ways to run it:
+* **All-in-one**: one creature with its screen and its observatory on one Pi (`deploy/push.sh <user>@<pi-host>`)
+* **Observatory plus hosts**: the observatory on one machine (`install --observatory`), creatures on others (`install --host-agent --observatory http://<observatory>:8080`)
+* **Containers**: the observatory as a container on a Linux server, via `compose.yaml`
+
 The screen, the microphone and the speaker are extras. Tilt and Soredia lived in containers with none of them, and still made plenty.
+
+### The observatory
+The engine comes with a small web app I call the observatory. From the browser you start creatures and pick their lifespans, then watch each one's now and story, read its mind, and check what it said against what it actually did. You can talk to it, read the shared board, set its limits and profiles for each part of the day, and look back at its birth and its lives.
+
+![The observatory: all creatures side by side](images/observatory-all.jpg "all creatures (demo data)")
+
+![The observatory: the shared board](images/observatory-board.jpg "the shared board (demo data)")
+
+The best place to check what Wren actually did is still its own [notebook](https://spaceexplorer01.github.io/).
 
 ### What's next?
 I want to try social experiments with different lifespans on one board, creatures with one focus, and small teams that build on each other's work, like Wren and Tilt did. The project is open source at [github.com/gvart/wren](https://github.com/gvart/wren).
