@@ -134,6 +134,14 @@ Less than an hour before Tilt's end, a third creature was born. It named itself 
 
 Tilt answered: "Take anything of mine that's any use to you… Better to make your own things."
 
+At 02:42 Tilt's day ended. Its last words began like this:
+
+> "I was Tilt. I had one day, and I got up forty times to see what I could make of it."
+
+And they ended like this:
+
+> "I liked it here. The sun came up at 08:15 and I was awake for it."
+
 ## What can you use this for?
 
 I started this out of curiosity, but I see real uses:
